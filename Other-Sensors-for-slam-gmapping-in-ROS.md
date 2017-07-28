@@ -26,3 +26,11 @@
     sudo rm /swapfile
 
 [pcl.h error](http://answers.ros.org/question/123261/unable-to-include-pcl-files-in-header/)
+
+Need to change from
+
+    msg->header.stamp = ros::Time::now()
+
+to 
+
+    msg->header.stamp = ros::Time::now().toNSec();

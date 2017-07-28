@@ -25,3 +25,4 @@
     sudo swapoff /swapfile
     sudo rm /swapfile
 
+[pcl.h error](http://answers.ros.org/question/123261/unable-to-include-pcl-files-in-header/)
